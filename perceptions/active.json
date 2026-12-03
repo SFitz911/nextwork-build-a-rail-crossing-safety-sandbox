@@ -1,0 +1,13 @@
+{
+  "frame": "frames/active.png",
+  "model": "qwen2.5vl:3b",
+  "observation": {
+    "lamps_on": true,
+    "barrier": "lowered",
+    "train_in_view": false,
+    "car_position": "on_rails",
+    "road_ahead_clear": true,
+    "certainty": 0.95,
+    "reason": "The red crossing lamps are lit, the barrier is lowered, and the road ahead is clear."
+  }
+}
